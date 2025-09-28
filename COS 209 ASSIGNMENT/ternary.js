@@ -1,0 +1,5 @@
+// Ternary operators provide shorthand for if-else
+const age = 18;
+const status = age >= 18 ? "Adult" : "Minor";
+
+console.log(status);
